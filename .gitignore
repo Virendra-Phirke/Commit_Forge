@@ -1,0 +1,13 @@
+# Cloned/local target repositories created at runtime
+repos/
+history-archive/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
